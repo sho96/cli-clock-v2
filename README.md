@@ -7,9 +7,9 @@ A Raspberry Pi desk display for the current time, date, and Open-Meteo weather.
 Edit `.env`:
 
 ```env
-CITY_NAME=Maebashi
-CITY_LAT=36.369708441000796
-CITY_LON=139.04284594873062
+CITY_NAME=Tokyo
+CITY_LAT=35.66779452367441
+CITY_LON=139.75045708369268
 ```
 
 Optional environment variables:
